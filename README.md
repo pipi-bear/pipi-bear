@@ -86,11 +86,11 @@ HackMD stats, auto-updated by .github/workflows/update-hackmd.yml
 edit the section between the markers by hand.
 -->
 <!--START_SECTION:hackmd-->
-────୨ৎ──── **205,797** views across **139** published notes ────୨ৎ────
+────୨ৎ──── **206,004** views across **139** published notes ────୨ৎ────
 
 |˚.🎀༘⋆ Popular notes .𖥔 ݁ ˖ | ✚ Recently updated ♬⋆.˚ |
 | --- | --- |
-| 🍀୭ [ML 筆記](https://hackmd.io/@pipibear/rJpuFUMxC) — 78,845 views<br>🍀୭ [特徵方程式](https://hackmd.io/@pipibear/SyR4AjQKp) — 8,222 views<br>🍀୭ [DMA ](https://hackmd.io/@pipibear/HyRI8kdPp) — 6,285 views | 🌷 [2026 AC Midterm solution explanation (partial)](https://hackmd.io/@pipibear/r1bWiA0azx) — 2026-12-09<br>🌷 [Advanced Compiler Design (ACD) 筆記](https://hackmd.io/@pipibear/rJhLyhimWg) — 2026-10-18<br>🌷 [SSA form (Single static assignment form)](https://hackmd.io/@pipibear/Bk2r1R-nGg) — 2026-10-18 |
+| 🍀୭ [ML 筆記](https://hackmd.io/@pipibear/rJpuFUMxC) — 78,863 views<br>🍀୭ [特徵方程式](https://hackmd.io/@pipibear/SyR4AjQKp) — 8,228 views<br>🍀୭ [DMA ](https://hackmd.io/@pipibear/HyRI8kdPp) — 6,297 views | 🌷 [2026 AC Midterm solution explanation (partial)](https://hackmd.io/@pipibear/r1bWiA0azx) — 2026-12-09<br>🌷 [Advanced Compiler Design (ACD) 筆記](https://hackmd.io/@pipibear/rJhLyhimWg) — 2026-10-18<br>🌷 [SSA form (Single static assignment form)](https://hackmd.io/@pipibear/Bk2r1R-nGg) — 2026-10-18 |
 <!--END_SECTION:hackmd-->
 
 
